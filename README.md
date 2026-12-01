@@ -3,7 +3,7 @@
 A supplier risk and transparency dashboard for five fashion companies (Zalando, H&M, Otto Group, ABOUT YOU, ARMEDANGELS). It shows where factories are, how much workplace safety information is visible, and which suppliers to look at first.
 
 **Live dashboard (Power BI):** https://app.powerbi.com/view?r=eyJrIjoiZDUzNWNjYjctZDJmOS00Mjc1LTljNGEtMzQ2MWYxNmU1ZDc1IiwidCI6ImU3YmJhNmZkLTc0Y2ItNDI1Ni1iOTYyLWJmNmU0NzEzZTExMCJ9
-**PDF version:** `thread-and-trace-dashboard.pdf` in this repository
+**PDF version:** [thread-and-trace-dashboard.pdf](thread-and-trace-dashboard.pdf)
 
 ## The business question
 Which supplier factories should a fashion company check first for workers' rights and safety, and where is the information too thin to tell?
